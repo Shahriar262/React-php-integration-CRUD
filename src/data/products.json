@@ -1,0 +1,337 @@
+[
+  {
+    "id": 1,
+    "name": "Keyboard",
+    "brand": "Generic",
+    "model": "Standard USB Keyboard",
+    "category": "Accessories",
+    "price": 1200,
+    "stock": 15,
+    "images": [
+      "https://i.postimg.cc/t47j3YmG/keyboard-1.webp",
+      "https://i.postimg.cc/Sxjh6Jtp/keyboard-2.webp",
+      "https://i.postimg.cc/CxdgGzrv/keyboard-3.webp"
+    ],
+    "shortDescription": "A comfortable keyboard for everyday typing and office work.",
+    "description": "Designed for comfortable everyday typing, this keyboard is suitable for office tasks, study, and general home use. Its familiar key layout makes it easy to use for long documents, emails, browsing, and routine productivity work. The practical USB connection keeps setup simple: connect it to a compatible computer and start working without a complicated installation process.",
+    "specifications": [
+      "USB Connection",
+      "Comfortable Keys",
+      "Durable Design",
+      "Standard Full-Size Layout"
+    ],
+    "features": [
+      "Easy plug-and-play setup",
+      "Suitable for office and home use",
+      "Comfortable everyday typing"
+    ],
+    "warranty": "1 Year (sample data)"
+  },
+  {
+    "id": 2,
+    "name": "Mouse",
+    "brand": "Generic",
+    "model": "Standard Optical USB Mouse",
+    "category": "Accessories",
+    "price": 600,
+    "stock": 25,
+    "images": [
+      "https://i.postimg.cc/PxDZPfkw/mouse-1.webp",
+      "https://i.postimg.cc/85vWjkVf/mouse-2.webp",
+      "https://i.postimg.cc/PxDZPfkC/mouse-3.webp"
+    ],
+    "shortDescription": "A simple and reliable mouse for daily computer use.",
+    "description": "This practical optical mouse is intended for everyday computer navigation at home, school, or the office. Its straightforward design makes it suitable for browsing, document work, and general desktop tasks. The USB connection offers a simple wired setup, while the familiar button and scroll-wheel layout makes it easy to use with a wide range of compatible computers.",
+    "specifications": [
+      "Optical Sensor",
+      "USB Connection",
+      "Ergonomic Design",
+      "Scroll Wheel"
+    ],
+    "features": [
+      "Simple wired connectivity",
+      "Comfortable everyday operation",
+      "Suitable for common desktop tasks"
+    ],
+    "warranty": "1 Year (sample data)"
+  },
+  {
+    "id": 3,
+    "name": "Monitor",
+    "brand": "Generic",
+    "model": "Full HD LED Monitor",
+    "category": "Electronics",
+    "price": 15000,
+    "stock": 8,
+    "images": [
+      "https://i.postimg.cc/rpSYxTTg/monitor-1.webp",
+      "https://i.postimg.cc/jjzkPTTc/monitor-2.webp",
+      "https://i.postimg.cc/mrx5PDvX/monitor-3.webp"
+    ],
+    "shortDescription": "A Full HD monitor suitable for office work and entertainment.",
+    "description": "This Full HD LED monitor provides a clear workspace for everyday productivity, online learning, and entertainment. The display is suitable for working with documents, browsing the web, watching videos, and using common desktop applications. Its HDMI connection makes it convenient to connect to compatible desktop computers and laptops. Check the exact panel, refresh rate, and port configuration against the manufacturer's listing before purchase.",
+    "specifications": [
+      "Full HD Display",
+      "LED Panel",
+      "HDMI Connection",
+      "Desktop Monitor"
+    ],
+    "features": [
+      "Clear Full HD viewing",
+      "Suitable for work and entertainment",
+      "Connects to compatible devices through HDMI"
+    ],
+    "warranty": "3 Years (sample data)"
+  },
+  {
+    "id": 4,
+    "name": "Headphone",
+    "brand": "Generic",
+    "model": "Stereo Headphone with Microphone",
+    "category": "Accessories",
+    "price": 1800,
+    "stock": 12,
+    "images": [
+      "https://i.postimg.cc/bJnbsYjG/headphone-1.webp",
+      "https://i.postimg.cc/B6FDXZGL/headphone-2.webp",
+      "https://i.postimg.cc/DZGs8fKZ/headphone-3.webp"
+    ],
+    "shortDescription": "A comfortable headphone for music, meetings and entertainment.",
+    "description": "Made for everyday listening and communication, this stereo headphone is suitable for music, video calls, online classes, and entertainment. Its built-in microphone supports voice communication on compatible devices, while the cushioned ear areas are designed to make regular use more comfortable. Check the connector type and device compatibility before buying.",
+    "specifications": [
+      "Stereo Sound",
+      "Built-in Microphone",
+      "Comfortable Ear Cushions",
+      "Wired Connection"
+    ],
+    "features": [
+      "Useful for meetings and online classes",
+      "Integrated microphone for voice calls",
+      "Designed for everyday listening"
+    ],
+    "warranty": "1 Year (sample data)"
+  },
+  {
+    "id": 5,
+    "name": "USB Cable",
+    "brand": "Generic",
+    "model": "USB Data and Charging Cable",
+    "category": "Accessories",
+    "price": 250,
+    "stock": 40,
+    "images": [
+      "https://i.postimg.cc/RZTgZRLb/usb-1.webp",
+      "https://i.postimg.cc/pLBsLZJc/usb-2.webp",
+      "https://i.postimg.cc/NjtNtVm7/usb-3.webp"
+    ],
+    "shortDescription": "A durable USB cable for everyday connectivity.",
+    "description": "This everyday USB cable is intended for compatible device connectivity, data transfer, or charging depending on the supported connector and device specifications. Its compact design makes it convenient to keep at a desk or carry in a laptop bag. Confirm the connector type, supported charging speed, and data-transfer capability for the exact cable before purchase.",
+    "specifications": [
+      "USB Connection",
+      "Durable Cable",
+      "Easy to Use",
+      "Compact Design"
+    ],
+    "features": [
+      "Convenient for everyday use",
+      "Useful as a desk or travel accessory",
+      "Compatible with devices using the matching connector"
+    ],
+    "warranty": "No Warranty (sample data)"
+  },
+  {
+    "id": 6,
+    "name": "Laptop",
+    "brand": "Acer",
+    "model": "Aspire 3 A325-42",
+    "category": "Electronics",
+    "price": 65000,
+    "stock": 5,
+    "images": [
+      "https://i.postimg.cc/pdxmVQLY/laptop-1.webp",
+      "https://i.postimg.cc/MGxnZ0p0/laptop-2.webp",
+      "https://i.postimg.cc/cJZv17Lg/laptop-3.webp"
+    ],
+    "shortDescription": "A versatile laptop for productivity, office work and everyday computing.",
+    "description": "The Acer Aspire 3 is positioned as an everyday laptop for productivity, office applications, web browsing, online learning, and general home or business use. The listed configuration in this practice dataset includes 8GB RAM and a 256GB SSD, providing memory for routine multitasking and solid-state storage for everyday responsiveness. Exact processor, display, memory upgrade options, and included accessories can vary by configuration, so verify the complete model specification before purchase.",
+    "specifications": [
+      "8GB RAM",
+      "256GB SSD",
+      "Full HD Display",
+      "Acer Aspire 3 Series"
+    ],
+    "features": [
+      "Suitable for everyday productivity",
+      "Solid-state storage",
+      "Useful for study, office work, and browsing"
+    ],
+    "warranty": "2 Years (sample data)"
+  },
+  {
+    "id": 7,
+    "name": "Wi-Fi Router",
+    "brand": "TP-Link",
+    "model": "Archer C6 AC1200",
+    "category": "Networking",
+    "price": 3500,
+    "stock": 10,
+    "images": [
+      "https://i.postimg.cc/V66wRgRS/router-1.webp",
+      "https://i.postimg.cc/W33Vn8nh/router-2.webp",
+      "https://i.postimg.cc/NMMt4D4L/router-3.webp"
+    ],
+    "shortDescription": "A dual-band Wi-Fi router for home and small-office networking.",
+    "description": "The TP-Link Archer C6 AC1200 is a dual-band wireless router designed to provide Wi-Fi connectivity for home and small-office environments. It supports 2.4GHz and 5GHz wireless bands, allowing compatible devices to connect on the band that best suits their needs. Gigabit Ethernet ports are useful for wired connections to compatible computers, televisions, and network devices. Coverage and real-world speed depend on the internet connection, building layout, interference, and connected devices.",
+    "specifications": [
+      "AC1200 Dual-Band Wi-Fi",
+      "2.4GHz and 5GHz Bands",
+      "Gigabit Ethernet Ports",
+      "External Antennas"
+    ],
+    "features": [
+      "Dual-band wireless connectivity",
+      "Wired Ethernet connections",
+      "Suitable for home and small-office networks"
+    ],
+    "warranty": "1 Year (sample data)"
+  },
+  {
+    "id": 8,
+    "name": "Webcam",
+    "brand": "Logitech",
+    "model": "C270 HD Webcam",
+    "category": "Accessories",
+    "price": 2800,
+    "stock": 9,
+    "images": [
+      "https://i.postimg.cc/B663gpgn/webcam-1.webp",
+      "https://i.postimg.cc/yNnBctFS/webcam-2.webp",
+      "https://i.postimg.cc/0NZxDFpK/webcam-3.webp"
+    ],
+    "shortDescription": "An HD webcam for video calls, online classes and meetings.",
+    "description": "The Logitech C270 is a compact HD webcam intended for video calls, online classes, remote meetings, and everyday communication. It includes an integrated microphone and is designed to work with compatible computers and supported video-calling applications. Image quality and available features may depend on lighting, software settings, operating-system support, and the application being used.",
+    "specifications": [
+      "720p HD Video",
+      "Built-in Microphone",
+      "USB Connection",
+      "Fixed-Focus Lens"
+    ],
+    "features": [
+      "Useful for video meetings and online learning",
+      "Compact design",
+      "USB connectivity"
+    ],
+    "warranty": "1 Year (sample data)"
+  },
+  {
+    "id": 9,
+    "name": "Printer",
+    "brand": "HP",
+    "model": "Laser 107a",
+    "category": "Office Equipment",
+    "price": 18500,
+    "stock": 6,
+    "images": [
+      "https://i.postimg.cc/j55TXcX5/printer-1.webp",
+      "https://i.postimg.cc/RFFmRdRV/printer-2.webp",
+      "https://i.postimg.cc/7664V9VP/printer-3.webp"
+    ],
+    "shortDescription": "A compact monochrome laser printer for everyday document printing.",
+    "description": "The HP Laser 107a is a monochrome laser printer designed for printing everyday documents in a home or small-office environment. Laser printing is useful for producing text-focused pages such as invoices, reports, forms, and study materials. Before purchase, confirm the supported paper sizes, connection options, toner model, and operating-system compatibility for the exact regional product variant.",
+    "specifications": [
+      "Monochrome Laser Printing",
+      "USB Connectivity",
+      "A4 Paper Support",
+      "Single-Function Printer"
+    ],
+    "features": [
+      "Designed for text document printing",
+      "Compact desktop footprint",
+      "Suitable for home and small-office use"
+    ],
+    "warranty": "1 Year (sample data)"
+  },
+  {
+    "id": 10,
+    "name": "UPS",
+    "brand": "Power Guard",
+    "model": "650VA Line-Interactive UPS",
+    "category": "Power Backup",
+    "price": 4500,
+    "stock": 11,
+    "images": [
+      "https://i.postimg.cc/yNnBctFg/ups-1.webp",
+      "https://i.postimg.cc/R0G9Kyc3/ups-2.webp"
+    ],
+    "shortDescription": "A compact UPS for temporary backup during power interruptions.",
+    "description": "This 650VA-class UPS is included as a practice product for a basic computer power-backup category. A UPS can provide short-term backup power and help connected equipment handle brief power interruptions, giving users time to save work and shut down safely. Actual backup duration depends on battery condition and the total connected load. Confirm the exact brand, model, battery capacity, output rating, and warranty from the retailer before using real product claims.",
+    "specifications": [
+      "650VA Capacity Class",
+      "Battery Backup",
+      "Surge Protection (model dependent)",
+      "Desktop UPS Form Factor"
+    ],
+    "features": [
+      "Temporary backup during power interruptions",
+      "Useful for basic desktop setups",
+      "Allows time for safe shutdown"
+    ],
+    "warranty": "1 Year (sample data)"
+  },
+  {
+    "id": 11,
+    "name": "SSD",
+    "brand": "Kingston",
+    "model": "A400 480GB SATA SSD",
+    "category": "Storage",
+    "price": 6500,
+    "stock": 14,
+    "images": [
+      "https://i.postimg.cc/9f1VZKGz/ssd-1.webp",
+      "https://i.postimg.cc/cJTZw2QJ/ssd-2.webp",
+      "https://i.postimg.cc/1zMPw2p5/ssd-3.webp"
+    ],
+    "shortDescription": "A SATA solid-state drive for storage upgrades on compatible computers.",
+    "description": "The Kingston A400 480GB is a SATA solid-state drive intended for compatible desktop and laptop storage upgrades. Replacing a traditional hard drive with an SSD can improve system responsiveness, application loading, and file access. Check the computer's supported drive size, SATA interface, available mounting space, and operating-system migration requirements before installation.",
+    "specifications": [
+      "480GB Capacity",
+      "2.5-inch SATA Form Factor",
+      "SATA Interface",
+      "Solid-State Storage"
+    ],
+    "features": [
+      "Suitable for compatible laptop and desktop upgrades",
+      "No moving mechanical parts",
+      "Useful for operating-system and application storage"
+    ],
+    "warranty": "3 Years (sample data)"
+  },
+  {
+    "id": 12,
+    "name": "Gaming Keyboard",
+    "brand": "A4Tech Bloody",
+    "model": "B120N Gaming Keyboard",
+    "category": "Accessories",
+    "price": 2200,
+    "stock": 7,
+    "images": [
+      "https://i.postimg.cc/TPQGgFrw/gaming-keyboard-1.webp",
+      "https://i.postimg.cc/rpgcx3Ss/gaming-keyboard-2.webp",
+      "https://i.postimg.cc/vmXMfkWy/gaming-keyboard-3.webp"
+    ],
+    "shortDescription": "A gaming-style keyboard for everyday typing and PC gaming setups.",
+    "description": "The A4Tech Bloody B120N is a gaming-style wired keyboard intended for desktop users who want a distinctive keyboard design for both everyday typing and gaming. Its full-size layout provides familiar access to commonly used keys, while its USB connection keeps setup straightforward on compatible computers. Confirm the exact key layout, lighting features, and regional model specifications from the retailer's listing.",
+    "specifications": [
+      "Wired USB Connection",
+      "Full-Size Layout",
+      "Gaming-Style Design",
+      "Desktop Keyboard"
+    ],
+    "features": [
+      "Suitable for gaming and everyday typing",
+      "Straightforward USB setup",
+      "Full-size keyboard layout"
+    ],
+    "warranty": "1 Year (sample data)"
+  }
+]
