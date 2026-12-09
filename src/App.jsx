@@ -34,7 +34,7 @@ function App() {
   }, []);
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/categories/`)
+    fetch(category_api_url)
       .then((res) => res.json())
       .then((data) => {
         setCategories(data);
