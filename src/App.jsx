@@ -1,26 +1,31 @@
 import { useEffect, useState } from "react";
 import { Toaster } from "react-hot-toast";
 import { Outlet } from "react-router";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
 
 function App() {
   const [productList, setProductList] = useState([]);
   const [currentPage, setCurrentPage] = useState(1);
+  const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [categoryLoading, setCategoryLoading] = useState(true);
   const [error, setError] = useState("");
 
-  const API_URL = `${import.meta.env.VITE_API_URL}/products/`;
-  console.log(API_URL);
+  // Products api
+  const product_api_url = `${import.meta.env.VITE_API_URL}/products/`;
+
+  // Categories api
+  const category_api_url = `${import.meta.env.VITE_API_URL}/categories/`;
 
   const perPage = 12;
 
   useEffect(() => {
-    fetch(API_URL)
+    fetch(product_api_url)
       .then((res) => res.json())
       .then((data) => {
-        setTimeout(() => {
-          setProductList(data);
-          setLoading(false);
-        }, 300);
+        setProductList(data);
+        setLoading(false);
       })
       .catch((err) => {
         setError("Failed to load products.");
@@ -28,21 +33,44 @@ function App() {
       });
   }, []);
 
+  useEffect(() => {
+    fetch(`${import.meta.env.VITE_API_URL}/categories/`)
+      .then((res) => res.json())
+      .then((data) => {
+        setCategories(data);
+        setCategoryLoading(false);
+      })
+      .catch((error) => {
+        console.error("Failed to load categories:", error);
+        setCategoryLoading(false);
+      });
+  }, []);
+
   return (
     <>
-      <Toaster position="top-right" />
+      <div className="min-h-screen flex flex-col">
+        <Toaster position="top-right" />
 
-      <Outlet
-        context={{
-          productList,
-          setProductList,
-          currentPage,
-          setCurrentPage,
-          perPage,
-          loading,
-          error,
-        }}
-      />
+        <Header />
+
+        <main className="flex-1">
+          <Outlet
+            context={{
+              productList,
+              setProductList,
+              currentPage,
+              setCurrentPage,
+              perPage,
+              loading,
+              error,
+              categories,
+              categoryLoading,
+            }}
+          />
+        </main>
+
+        <Footer />
+      </div>
     </>
   );
 }

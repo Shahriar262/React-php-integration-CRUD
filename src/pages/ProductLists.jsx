@@ -2,6 +2,8 @@ import { useNavigate, useOutletContext } from "react-router";
 import ProductCard from "../components/ProductCard";
 import { FaSpinner } from "react-icons/fa";
 import toast from "react-hot-toast";
+import CategoryFilter from "../components/CategoryFilter";
+import { useState } from "react";
 
 function ProductLists() {
   const {
@@ -12,15 +14,26 @@ function ProductLists() {
     perPage,
     loading,
     error,
+    categories,
+    categoryLoading,
   } = useOutletContext();
   const navigate = useNavigate();
+
+  const [selectedCategory, setSelectedCategory] = useState(0);
+
+  const productFilter =
+    selectedCategory === 0
+      ? productList
+      : productList.filter(
+          (product) => product.category_id === selectedCategory,
+        );
 
   // Pagination
 
   const startIndex = (currentPage - 1) * perPage;
-  const currentProducts = productList.slice(startIndex, startIndex + perPage);
+  const currentProducts = productFilter.slice(startIndex, startIndex + perPage);
 
-  const totalPages = Math.ceil(productList.length / perPage);
+  const totalPages = Math.ceil(productFilter.length / perPage);
 
   // delete functionality
   const handleDelete = (id) => {
@@ -60,16 +73,16 @@ function ProductLists() {
 
   return (
     <>
-      <main className="min-h-screen bg-gray-100 px-3 py-6 sm:px-5 sm:py-8 lg:px-8 lg:py-10">
+      <div className="bg-gray-100 px-3 py-4 sm:px-5 sm:py-5 lg:px-8 lg:py-6">
         <div className="max-w-7xl mx-auto">
           {/* Page Header */}
-          <div className="mb-6 sm:mb-8 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
+          <div className="mb-6 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
             <div>
-              <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-800">
+              <h1 className="text-xl md:text-2xl font-bold text-gray-800">
                 Product Management
               </h1>
 
-              <p className="text-xs sm:text-sm text-gray-500 mt-1">
+              <p className="text-xs sm:text-[13px] text-gray-600 mt-1">
                 Manage your products and inventory
               </p>
             </div>
@@ -83,12 +96,20 @@ function ProductLists() {
           </div>
 
           {/* Product Count */}
-          <div className="mb-4 sm:mb-5">
+          {/* <div className="mb-4">
             <p className="text-xs sm:text-sm text-gray-600">
               Total Products:{" "}
               <span className="font-semibold">{productList.length}</span>
             </p>
-          </div>
+          </div> */}
+
+          <CategoryFilter
+            categories={categories}
+            categoryLoading={categoryLoading}
+            selectedCategory={selectedCategory}
+            setSelectedCategory={setSelectedCategory}
+            setCurrentPage={setCurrentPage}
+          ></CategoryFilter>
 
           {/* Product List */}
           {loading ? (
@@ -102,7 +123,7 @@ function ProductLists() {
               No products found.
             </p>
           ) : (
-            <div className="grid grid-cols-2 lg:grid-cols-6 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2">
               {currentProducts.map((product) => (
                 <ProductCard
                   key={product.id}
@@ -145,7 +166,7 @@ function ProductLists() {
             </button>
           </div>
         </div>
-      </main>
+      </div>
     </>
   );
 }
